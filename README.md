@@ -38,12 +38,6 @@ If something goes wrong, check the log at:
 ~/Library/Application Support/Undertale Yellow Mac/launcher.log
 ```
 
-## How It Works
-
-macOS only supports OpenGL 4.1, but the game's DirectX 11 renderer needs OpenGL 4.3+ under Wine's default translation layer (wined3d). This causes a black screen with audio still playing.
-
-The fix: [DXVK-macOS](https://github.com/Gcenx/DXVK-macOS) translates DirectX 11 → Vulkan, and Wine's bundled [MoltenVK](https://github.com/KhronosGroup/MoltenVK) translates Vulkan → Metal. This bypasses OpenGL entirely and renders correctly on Apple Silicon and Intel Macs.
-
 ## Credits
 
 - **Undertale Yellow** by [Team Mago](https://gamejolt.com/games/UndertaleYellow/136925) — a free fan game.
