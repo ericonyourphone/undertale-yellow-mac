@@ -38,6 +38,10 @@ If something goes wrong, check the log at:
 ~/Library/Application Support/Undertale Yellow Mac/launcher.log
 ```
 
+## How It Works
+
+The Windows game runs through [Wine](https://www.winehq.org/) (translating Windows APIs to macOS), with [DXVK-macOS](https://github.com/Gcenx/DXVK-macOS) handling the DirectX 11 → Vulkan translation and [MoltenVK](https://github.com/KhronosGroup/MoltenVK) bridging Vulkan → Metal for native GPU rendering on Apple Silicon and Intel Macs.
+
 ## Credits
 
 - **Undertale Yellow** by [Team Mago](https://gamejolt.com/games/UndertaleYellow/136925) — a free fan game.
